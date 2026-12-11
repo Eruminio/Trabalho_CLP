@@ -1,0 +1,4 @@
+linha 1 ok
+linha 2 ok
+falha #ERRO# aqui
+nunca lida

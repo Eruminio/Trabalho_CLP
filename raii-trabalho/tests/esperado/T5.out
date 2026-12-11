@@ -1,0 +1,6 @@
+Arquivo: tests/dados/valido1.txt | linhas: 3 | palavras: 8 | caracteres: 62
+ERRO [abertura]: nao foi possivel abrir 'tests/dados/nao_existe.txt'
+ERRO [marcador]: sequencia #ERRO# na linha 3 de 'tests/dados/com_erro.txt'; processamento interrompido
+Arquivo: tests/dados/valido2.txt | linhas: 4 | palavras: 10 | caracteres: 66
+Arquivo: tests/dados/vazio.txt | linhas: 0 | palavras: 0 | caracteres: 0
+Totais (3 arquivo(s) processado(s) com sucesso): linhas=7 palavras=18 caracteres=128

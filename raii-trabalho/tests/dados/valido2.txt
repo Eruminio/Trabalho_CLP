@@ -1,0 +1,4 @@
+primeira   linha	com tab
+
+  coração e ação  
+ultima sem quebra
